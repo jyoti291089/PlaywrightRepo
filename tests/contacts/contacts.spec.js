@@ -68,7 +68,7 @@ test('contactmodule', async({page})=>{
     await page.locator('//a[text()="Sign Out"]').click()
 })
 //! Using POM
-test.only('contactpom', async({page})=>{
+test('contactpom', async({page})=>{
     let sign = new loginclass(page) //Creating object of loginclass
     await sign.launchurl(login.url)
     await sign.details(login.username,login.password)

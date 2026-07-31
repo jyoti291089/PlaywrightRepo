@@ -29,7 +29,7 @@ test('organization', async({page})=>{
     await page.locator('//a[text()="Sign Out"]').click()
 })
 
-test.only('organization1', async({page})=>{
+test('organization1', async({page})=>{
     //!Login to the application
     test.slow()
     await page.goto('http://localhost:8888/index.php?action=Login&module=Users')

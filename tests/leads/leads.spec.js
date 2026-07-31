@@ -92,7 +92,7 @@ test('pom', async({page})=>{
     await signin.button.click()
 })
 
-test.only('pom2', async({page})=>{
+test('pom2', async({page})=>{
     test.slow()
     let sign = new loginclass(page) //Creating object
     await sign.launchurl(login.url)

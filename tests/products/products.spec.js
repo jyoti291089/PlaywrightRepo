@@ -37,7 +37,7 @@ test('productmodule', async({page})=>{
     await page.locator('//a[text()="Sign Out"]').click()
 })
 
-test.only('productpom', async({page})=>{
+test('productpom', async({page})=>{
     let sign=new loginclass(page)
     await sign.launchurl(login.url)
     await sign.details(login.username,login.password)
